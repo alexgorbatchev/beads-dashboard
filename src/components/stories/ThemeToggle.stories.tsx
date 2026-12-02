@@ -33,8 +33,8 @@ const Default: Story = {
       await expect(window.localStorage.getItem("theme")).toBe("light");
 
       await userEvent.click(trigger);
-      await userEvent.keyboard("{ArrowDown}{ArrowDown}{ArrowDown}");
-      await userEvent.keyboard("{Enter}");
+      const documentBody = within(canvasElement.ownerDocument.body);
+      await userEvent.click(await documentBody.findByRole("menuitem", { name: "System" }));
 
       await waitFor(() => {
         expect(window.localStorage.getItem("theme")).toBe("system");

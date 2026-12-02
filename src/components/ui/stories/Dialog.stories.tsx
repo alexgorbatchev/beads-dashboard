@@ -27,7 +27,9 @@ const Default: Story = {
 
     await userEvent.click(canvas.getByRole("button", { name: "Open dialog" }));
 
-    await expect(documentBody.getByRole("dialog", { name: "Release checklist" })).toBeVisible();
+    await waitFor(() => {
+      expect(documentBody.getByRole("dialog", { name: "Release checklist" })).toBeVisible();
+    });
     await expect(documentBody.getByText("Verify the smoke tests before promoting this build.")).toBeVisible();
 
     await userEvent.click(documentBody.getByRole("button", { name: "Close" }));

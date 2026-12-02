@@ -26,7 +26,9 @@ const Default: Story = {
     const trigger = canvas.getByText("Hover me");
 
     await userEvent.hover(trigger);
-    await expect(documentBody.getByText("Tooltip content")).toBeVisible();
+    await waitFor(() => {
+      expect(documentBody.getByText("Tooltip content")).toBeVisible();
+    });
 
     await userEvent.unhover(trigger);
     await waitFor(() => {

@@ -11,7 +11,7 @@ React + Vite frontend with an Express/WebSocket backend for browsing Beads proje
 - Start frontend only: `bun dev:ui`
 - Lint: `bun lint`
 - Build: `bun run build`
-- Root validation: `bun run validate` (lint, build, frontend Vitest/Storybook browser tests, and Bun server tests)
+- Root validation: `bun run validate` (lint, build, frontend Vitest unit and Bun Storybook browser tests, and Bun server tests)
 - Frontend tests: `bun run test`
 - Full server tests: `bun run test:server`
 - Format check: `bun run format:check`
