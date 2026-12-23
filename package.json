@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@alexgorbatchev/storybook-test-runner-bun": "1.0.3",
-    "@alexgorbatchev/typescript-ai-policy": "^5.0.3",
+    "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#e4fe4c8ffd0137efd67707214d36e65117ee5a26",
     "@playwright/test": "1.65.2",
     "@storybook/react-vite": "^10.3.5",
     "@tailwindcss/vite": "^4.2.4",

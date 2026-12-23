@@ -21,7 +21,7 @@
       },
       "devDependencies": {
         "@alexgorbatchev/storybook-test-runner-bun": "1.0.3",
-        "@alexgorbatchev/typescript-ai-policy": "^5.0.3",
+        "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#e4fe4c8ffd0137efd67707214d36e65117ee5a26",
         "@playwright/test": "1.65.2",
         "@storybook/react-vite": "^10.3.5",
         "@tailwindcss/vite": "^4.2.4",
@@ -53,7 +53,7 @@
 
     "@alexgorbatchev/storybook-test-runner-bun": ["@alexgorbatchev/storybook-test-runner-bun@1.0.3", "", { "peerDependencies": { "monocart-coverage-reports": "^2.13.2", "playwright": "^1.65.1" }, "bin": { "test-storybook": "src/cli.ts" } }, "sha512-rIrbLxJPsaS5SaiICPNNxM9EKP4F9Kh/nVWlBgdzvaRN/Ok5TOe5WGhd4V0HsiEePXBzFkzsUErHQW9IPsvkcw=="],
 
-    "@alexgorbatchev/typescript-ai-policy": ["@alexgorbatchev/typescript-ai-policy@5.0.3", "", { "peerDependencies": { "@typescript/native-preview": "^7.0.0-dev.20260330.1", "oxfmt": "^0.42.0", "oxlint": "^1.57.0", "typescript": "^6" }, "optionalPeers": ["@typescript/native-preview", "typescript"], "bin": { "typescript-ai-policy-fix-semantic": "dist/bin/typescript-ai-policy-fix-semantic.js" } }, "sha512-R+jle287+dhBLA0u0hbeS1BbHNLi3IlyjiMND2xvp62Vy3w/PRAgMOtUI062RdhJtABv/yjrWKUbsvE4vWL+2g=="],
+    "@alexgorbatchev/typescript-ai-policy": ["@alexgorbatchev/typescript-ai-policy@github:alexgorbatchev/typescript-ai-policy#e4fe4c8", { "peerDependencies": { "@typescript/native-preview": "^7.0.0-dev.20260330.1", "oxfmt": "^0.42.0", "oxlint": "^1.57.0", "typescript": "^6" }, "optionalPeers": ["@typescript/native-preview", "typescript"], "bin": { "typescript-ai-policy-fix-semantic": "./dist/bin/typescript-ai-policy-fix-semantic.js" } }, "alexgorbatchev-typescript-ai-policy-e4fe4c8", "sha512-Yk0mqB6gvH4/YnA85IpGIYLO5U+W0kMFvtKtQWW8UmrqZZh6nZbB6mJv1g7FNpMxvda0KcvJoz+4XahneUZ5+A=="],
 
     "@asamuzakjp/css-color": ["@asamuzakjp/css-color@5.1.11", "", { "dependencies": { "@asamuzakjp/generational-cache": "^1.0.1", "@csstools/css-calc": "^3.2.0", "@csstools/css-color-parser": "^4.1.0", "@csstools/css-parser-algorithms": "^4.0.0", "@csstools/css-tokenizer": "^4.0.0" } }, "sha512-KVw6qIiCTUQhByfTd78h2yD1/00waTmm9uy/R7Ck/ctUyAPj+AEDLkQIdJW0T8+qGgj3j5bpNKK7Q3G+LedJWg=="],
 
