@@ -9,7 +9,7 @@ const inputVariants = cva(
       variant: {
         default: "h-9 rounded-md bg-transparent px-3 py-1 text-base shadow-xs dark:bg-input/30 md:text-sm",
         surface:
-          "h-9 rounded-lg border-border bg-surface px-3 py-1 text-sm text-primary placeholder:text-muted focus-visible:ring-accent/50",
+          "h-9 rounded-lg border-border bg-surface px-3 py-1 text-sm text-primary placeholder:text-muted-foreground focus-visible:ring-accent/50",
         title:
           "h-9 flex-1 rounded border-border bg-surface px-2 py-1 text-lg font-semibold text-primary focus-visible:ring-accent/50",
         compact:

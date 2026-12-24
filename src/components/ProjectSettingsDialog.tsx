@@ -49,7 +49,7 @@ function ProjectSettingRow({
   return (
     <Panel variant="row">
       <Stack variant="settingsRow">
-        <Stack variant="section">
+        <Stack variant="sectionFill">
           <Input
             value={draftPath}
             onChange={(event) => onDraftPathChange(project.path, event.target.value)}

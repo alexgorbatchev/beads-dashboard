@@ -327,7 +327,7 @@ export function IssueDetail({
                   onClick={() => onUpdateField && startEditing("title", issue.title)}
                 >
                   {issue.title}
-                  {onUpdateField && <Icon icon={Pencil} size="xs" />}
+                  {onUpdateField && <Icon icon={Pencil} size="xs" placement="titleEnd" />}
                 </SheetTitle>
               )}
             </Stack>

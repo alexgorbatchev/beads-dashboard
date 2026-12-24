@@ -52,6 +52,7 @@ const iconVariants = cva("shrink-0", {
     placement: {
       default: "",
       search: "absolute top-1/2 left-3 -translate-y-1/2",
+      titleEnd: "ml-2 inline-block opacity-0 group-hover:opacity-50",
     },
   },
   defaultVariants: {
@@ -211,6 +212,7 @@ const stackVariants = cva("", {
       rowWide: "flex items-center justify-between gap-4",
       actions: "flex justify-end gap-2 pt-2",
       section: "flex flex-col gap-2",
+      sectionFill: "flex min-w-0 flex-1 flex-col gap-2",
       spaciousSection: "flex flex-col gap-3",
       list: "flex flex-col gap-1",
       cardList: "flex flex-col gap-3",
@@ -378,13 +380,23 @@ interface IAppPrimitivesSectionHeadingProps {
   children: ReactNode;
   icon?: LucideIcon;
   action?: ReactNode;
+  /** The heading shares a line with controls, so the row owns the space below. */
+  isInRow?: boolean;
 }
 
-function AppPrimitivesSectionHeading({ children, icon, action }: IAppPrimitivesSectionHeadingProps): JSX.Element {
+function AppPrimitivesSectionHeading({
+  children,
+  icon,
+  action,
+  isInRow = false,
+}: IAppPrimitivesSectionHeadingProps): JSX.Element {
   return (
     <h3
       data-testid="AppPrimitivesSectionHeading"
-      className="mb-2 flex items-center gap-2 text-xs font-medium text-muted uppercase tracking-wider"
+      className={cn(
+        "flex items-center gap-2 text-xs font-medium text-muted uppercase tracking-wider",
+        !isInRow && "mb-2",
+      )}
     >
       {icon && <AppPrimitivesIcon icon={icon} size="xs" />}
       {children}
@@ -503,7 +515,7 @@ function AppPrimitivesSearchInput({
         placeholder={placeholder}
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-9 w-64 rounded-lg border border-border bg-surface pr-3 pl-9 text-sm transition-all placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/50 focus:outline-none"
+        className="h-9 w-64 rounded-lg border border-border bg-surface pr-3 pl-9 text-sm transition-all placeholder:text-muted-foreground focus:border-accent focus:ring-2 focus:ring-accent/50 focus:outline-none"
       />
       {shortcutHint && (
         <span className="absolute top-1/2 right-3 -translate-y-1/2 rounded-sm border border-border bg-surface px-1.5 py-0.5 font-mono text-[11px] font-medium text-muted">
@@ -544,7 +556,9 @@ function AppPrimitivesStatRow({ icon, tone, label, value }: IAppPrimitivesStatRo
   return (
     <AppPrimitivesStack variant="statRow" testId="AppPrimitivesStatRow">
       <AppPrimitivesIcon icon={icon} size="xs" tone={tone} />
-      <AppPrimitivesText variant="body">{label}</AppPrimitivesText>
+      <AppPrimitivesStack variant="navTextBlock">
+        <AppPrimitivesText variant="body">{label}</AppPrimitivesText>
+      </AppPrimitivesStack>
       <AppPrimitivesText variant="monoMuted">{value}</AppPrimitivesText>
     </AppPrimitivesStack>
   );
@@ -588,9 +602,11 @@ function AppPrimitivesProjectStatRow({ project, open, total }: IAppPrimitivesPro
   return (
     <AppPrimitivesStack variant="statRow" testId="AppPrimitivesProjectStatRow">
       <span className="size-2 rounded-full bg-accent/50" />
-      <AppPrimitivesText variant="body" wrap="truncate">
-        {project}
-      </AppPrimitivesText>
+      <AppPrimitivesStack variant="navTextBlock">
+        <AppPrimitivesText as="div" variant="body" wrap="truncate">
+          {project}
+        </AppPrimitivesText>
+      </AppPrimitivesStack>
       <AppPrimitivesText variant="monoMuted">
         {open}/{total}
       </AppPrimitivesText>

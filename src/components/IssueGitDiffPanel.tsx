@@ -39,7 +39,7 @@ export function IssueGitDiffPanel({ diff, isLoading, error, onLoad }: IIssueGitD
   return (
     <Stack as="section" variant="spaciousSection" testId="IssueGitDiffPanel">
       <Stack variant="panelHeader">
-        <SectionHeading icon={GitBranch}>
+        <SectionHeading icon={GitBranch} isInRow>
           Worktree / Branch Diff
         </SectionHeading>
         <Button
