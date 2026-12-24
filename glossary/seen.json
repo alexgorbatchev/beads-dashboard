@@ -1,0 +1,168 @@
+{
+  "D01": {
+    "src/components/IssueDetail.tsx#<SheetContent size=\"detail\"": "84c0fdcae10c",
+    "src/components/ui/Sheet.tsx#const sheetDetailStyle": "4727438a17d1"
+  },
+  "D02": {
+    "src/components/IssueDetail.tsx#<SheetHeader variant=\"detail\">": "9068fde1399f"
+  },
+  "D03": {
+    "src/components/IssueDetail.tsx#const STATUS_CONFIG": "44b4c35e3326",
+    "src/components/IssueDetail.tsx#{(Object.entries(STATUS_CONFIG)": "76e5cf8ca52a"
+  },
+  "D04": {
+    "src/components/IssueDetail.tsx#const PRIORITY_CONFIG": "3883af5dc8aa",
+    "src/components/IssueDetail.tsx#{(Object.entries(PRIORITY_CONFIG)": "5e2bc0995484"
+  },
+  "D05": {
+    "src/components/IssueDetail.tsx#{/* Pin */}": "8d148d4110af"
+  },
+  "D06": {
+    "src/components/IssueDetail.tsx#{isDeleteConfirmationOpen && (": "31631737fc46"
+  },
+  "D07": {
+    "src/components/IssueDetail.tsx#{/* Description */}": "4d89d10409c3",
+    "src/components/MarkdownContent.tsx": "c669685f3c8a"
+  },
+  "D08": {
+    "src/components/IssueDetail.tsx#{editingField === \"description\" ? (": "91df2daad704"
+  },
+  "D09": {
+    "src/components/IssueDetail.tsx#{/* Labels */}": "204cac42967c"
+  },
+  "D10": {
+    "src/components/IssueDetail.tsx#{/* Due Date / Defer Until */}": "3f2ec77df40c",
+    "src/components/IssueDetail.tsx#function formatRelativeDate(": "452195739eb8"
+  },
+  "D11": {
+    "src/components/IssueGitDiffPanel.tsx": "6245d0bbf74e"
+  },
+  "D12": {
+    "src/components/IssueDetail.tsx#{/* Dependencies */}": "95a5d3f84f29"
+  },
+  "D13": {
+    "src/components/IssueDetail.tsx#{/* Events Timeline */}": "0919cf2c207e",
+    "src/components/IssueDetail.tsx#function formatEventDescription(": "2ca22ee3340a"
+  },
+  "D14": {
+    "src/components/IssueDetail.tsx#{/* Comments */}": "606b77481ffd"
+  },
+  "D15": {
+    "src/components/IssueDetail.tsx#<Stack as=\"section\" variant=\"spaciousSection\">": "e1544ef880d3"
+  },
+  "D16": {
+    "src/components/ui/Sheet.tsx#const sheetContentVariants": "f964f27bfbae",
+    "src/components/ui/Sheet.tsx#function SheetOverlay(": "06e4b0a29a81"
+  },
+  "K01": {
+    "src/components/IssueList.tsx#<Stack variant=\"kanbanBoard\">": "332a8d7d6703",
+    "src/components/IssueList.tsx#const KANBAN_COLUMNS": "a57254738921"
+  },
+  "K02": {
+    "src/components/IssueList.tsx#<KanbanColumnPanel": "458cef38858c",
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesKanbanColumn(": "ff1c6290aefd"
+  },
+  "K03": {
+    "src/components/IssueList.tsx#<KanbanIssueCard": "d3aa317ba01d",
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesKanbanIssueCard(": "8895eb1d0f14"
+  },
+  "K04": {
+    "src/components/IssueList.tsx#{columnIssues.length === 0 && (": "857781529073",
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesKanbanColumn(": "ff1c6290aefd"
+  },
+  "K05": {
+    "src/components/IssueList.tsx#{columnIssues.length === 0 && (": "857781529073"
+  },
+  "L01": {
+    "src/components/IssueList.tsx#<Stack as=\"header\"": "c30ed992c5b1"
+  },
+  "L02": {
+    "src/components/IssueList.tsx#<SearchInput": "bde63d657721",
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesSearchInput(": "d4db9091a40f"
+  },
+  "L03": {
+    "src/components/IssueList.tsx#<Stack variant=\"statusTabs\">": "0b78952424d9",
+    "src/components/IssueList.tsx#const STATUS_FILTERS": "b47bab188aa5"
+  },
+  "L04": {
+    "src/components/IssueList.tsx#<DropdownMenu>": "4cb0e9d73396",
+    "src/components/IssueList.tsx#const STATUS_DROPDOWN_FILTERS": "70adcc282189"
+  },
+  "L05": {
+    "src/components/IssueList.tsx#<Stack variant=\"viewToggle\">": "f68a90a39f64"
+  },
+  "L06": {
+    "src/components/IssueList.tsx#{/* Label Filters */}": "4b4dc4aec3d9"
+  },
+  "L07": {
+    "src/components/IssueList.tsx#function IssueSection(": "9219a17a01b7"
+  },
+  "L08": {
+    "src/components/IssueRow.tsx#size=\"comfortable\"": "f93cddd63a1e"
+  },
+  "L09": {
+    "src/components/IssueRow.tsx#if (viewMode === \"compact\")": "ff1bb2536ab2"
+  },
+  "L10": {
+    "src/components/IssueRow.tsx#size=\"comfortable\"": "f93cddd63a1e",
+    "src/App.tsx#if (e.key === \"j\"": "f310164fe07a",
+    "src/App.tsx#if (e.key === \"k\"": "464da6e86bee"
+  },
+  "L11": {
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesPriorityBar(": "14fe0c4ad508",
+    "src/components/ui/AppPrimitives.tsx#function priorityBarToneClass(": "489339e1df4b"
+  },
+  "L12": {
+    "src/components/IssueRow.tsx#const STATUS_BADGE_STATES": "e6cfedd73664",
+    "src/components/ui/badgeVariants.ts": "097e02313a67"
+  },
+  "L13": {
+    "src/components/IssueList.tsx#<Stack variant=\"emptyState\">": "789af529a13c"
+  },
+  "L14": {
+    "src/components/IssueList.tsx#<Stack variant=\"loadingState\">": "c64185a20f34"
+  },
+  "L15": {
+    "src/components/IssueRow.tsx#const STATUS_ICONS": "df74061314df",
+    "src/components/ui/AppPrimitives.tsx#in_progress: \"text-[var(--color-status-progress)] animate-pulse\"": "e36419955e74"
+  },
+  "S01": {
+    "src/components/ProjectSidebar.tsx#<SidebarShell": "f68a71ab11d5"
+  },
+  "S02": {
+    "src/components/ProjectSidebar.tsx#<Stack variant=\"sidebarTopNav\">": "c8bf5e82177e"
+  },
+  "S03": {
+    "src/components/ProjectSidebar.tsx#{projects.map((project) => (": "4b8fe911df35"
+  },
+  "S04": {
+    "src/components/StatsWidget.tsx": "57710d2d7d3a"
+  },
+  "S05": {
+    "src/components/ProjectSidebar.tsx#<SidebarResizeHandle": "e91789fb46e3",
+    "src/components/ProjectSidebar.tsx#function clampSidebarWidth": "c3bd302fb2cd",
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesSidebarResizeHandle(": "987ae20fbfd7"
+  },
+  "S06": {
+    "src/components/ThemeToggle.tsx": "62c7f8e716dc"
+  },
+  "S07": {
+    "src/components/ProjectSidebar.tsx#<Stack variant=\"sidebarActions\">": "6aec34c9b1e0"
+  },
+  "W01": {
+    "src/components/CreateIssueDialog.tsx": "299047ad1245"
+  },
+  "W02": {
+    "src/components/CreateIssueDialog.tsx#{error && <Panel": "22384a558dfc"
+  },
+  "W03": {
+    "src/components/ProjectSettingsDialog.tsx#export function ProjectSettingsDialog(": "46b015671b5a"
+  },
+  "W04": {
+    "src/components/ProjectSettingsDialog.tsx#function ProjectSettingRow(": "c6a291d690ce"
+  },
+  "shared": {
+    "src/index.css": "d137e9642878",
+    "src/components/ui/buttonVariants.ts": "934b8f61f82f"
+  }
+}

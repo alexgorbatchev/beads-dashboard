@@ -6,3 +6,9 @@ repos:
         entry: bun run validate
         language: system
         pass_filenames: false
+      - id: beads-dashboard-glossary
+        name: beads-dashboard glossary
+        entry: just glossary-check
+        language: system
+        files: ^(glossary/|src/)
+        pass_filenames: false

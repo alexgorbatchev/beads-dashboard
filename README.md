@@ -191,10 +191,24 @@ bun run validate
 `bun run validate` is the canonical root check. It runs linting, the production build, the frontend Vitest unit and Bun Storybook
 browser suite, and the Bun server suite.
 
+### Glossary
+
+`glossary/site/` is a visual glossary that gives each part of the interface a name and a code for use in change requests.
+It needs an HTTP server, for example `devhost start` with the checked-in `devhost.toml`.
+
+Its pictures come from the running interface with made-up data. Refreshing them needs Node.js 22 or newer and `ffmpeg`
+with `ffprobe`:
+
+```bash
+just glossary          # photograph every entry again
+just glossary L08 K03  # only these entries
+just glossary-check    # check the files, and name the entries whose code changed since their picture
+```
+
 ### Pre-commit hooks
 
-This repository includes a `.pre-commit-config.yaml` with a local hook that runs `bun run validate` before commits. If
-you use the Python `pre-commit` tool, install the hook with:
+This repository includes a `.pre-commit-config.yaml` with local hooks that run `bun run validate` before commits, and
+`just glossary-check` when a commit changes `glossary/` or `src/`. If you use the Python `pre-commit` tool, install the hooks with:
 
 ```bash
 pre-commit install

@@ -16,6 +16,8 @@ React + Vite frontend with an Express/WebSocket backend for browsing Beads proje
 - Full server tests: `bun run test:server`
 - Format check: `bun run format:check`
 - Format: `bun run format`
+- Refresh the glossary's pictures: `just glossary [CODE...]`
+- Check the glossary's files: `just glossary-check`
 - Targeted server test: `bun test server/__tests__/db.test.ts`
 - Targeted project settings test: `bun test server/__tests__/projectSettings.test.ts`
 
@@ -35,6 +37,11 @@ React + Vite frontend with an Express/WebSocket backend for browsing Beads proje
 - Treat the `bd` CLI as the Beads data source. Do not read Beads storage files directly for project discovery, issue lists, detail panels, stats, labels, relationships, comments, history, or mutations.
 - Keep issue detail reads routed through `server/getIssueFromBeadsCli.ts`, which runs `bd show --json --long` from the configured project path.
 - Keep backend tests adjacent to the backend code under `server/__tests__/`. The canonical CLI-backed project source coverage is `server/__tests__/db.test.ts`.
+
+## Glossary
+
+- Codes such as `L08` refer to entries in `glossary/site/entries.js`; `glossary/captures.mjs` names their source. In the same commit as an interface change, run `just glossary CODE...` for the changed parts, look at the new pictures and correct the text. Give a new part an entry and a capture. For a removed part, delete its entry, capture and media, and add its code to `retired`. Never renumber or reuse a code.
+- Photograph only the made-up data in `glossary/fixtures.mjs`, never a real project.
 
 ## Documentation maintenance
 
@@ -67,6 +74,7 @@ React + Vite frontend with an Express/WebSocket backend for browsing Beads proje
 - Always: run `bun run validate` before claiming completion after changing TypeScript, React, Vite, server code, test configuration, or validation policy.
 - Always: run `bun run test` for frontend component, hook, Storybook, Vitest, or browser-test changes; use targeted Storybook/Vitest runs only as an intermediate step, not the final check.
 - Always: run `bun run test:server` for backend route, storage, project-discovery, CORS, or response-shape changes; targeted server tests are acceptable during iteration but do not replace the full server suite when backend behavior changes.
+- Always: run `just glossary-check` after changing `glossary/` or moving a file that `glossary/captures.mjs` names.
 - Always: run `bun test server/__tests__/db.test.ts` after changing `server/db.ts`, project discovery, CLI-backed Beads data access, or mutation routing.
 - Always: run `bun test server/__tests__/projectSettings.test.ts` after changing configured-project discovery, `.projects.json` handling, or `/api/settings/projects` routes.
 - Ask first: dependency changes, CI/workflow edits, broad CORS/host exposure changes, or any plan to bypass the `bd` CLI for Beads data access.

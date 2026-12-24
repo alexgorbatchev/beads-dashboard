@@ -29,3 +29,11 @@ clean:
         find .tmp -xdev -mindepth 1 -maxdepth 1 -type f -mtime +0 -ctime +0 \
             -exec git --literal-pathspecs clean -fX -- {} +
     fi
+
+# Photograph the glossary's entries again, all of them or only the given codes
+glossary *codes:
+    node glossary/refresh.mjs {{codes}}
+
+# Check the glossary's files and name the entries whose code changed since their picture
+glossary-check:
+    node glossary/refresh.mjs --offline

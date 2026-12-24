@@ -1,0 +1,9 @@
+name = "beads-dashboard"
+
+[services.glossary]
+serve = "glossary/site"
+host = "beads-dashboard-glossary"
+primary = true
+
+[devtools]
+idleTimeout = "0s"
