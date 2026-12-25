@@ -82,7 +82,9 @@
   },
   "L03": {
     "src/components/IssueList.tsx#<Stack variant=\"statusTabs\">": "0b78952424d9",
-    "src/components/IssueList.tsx#const STATUS_FILTERS": "b47bab188aa5"
+    "src/components/IssueList.tsx#const STATUS_FILTERS": "b47bab188aa5",
+    "src/components/ui/AppPrimitives.tsx#function AppPrimitivesStatusCount(": "fab2529542f8",
+    "src/components/ui/AppPrimitives.tsx#function statusCountToneClass(": "ba053cd774e9"
   },
   "L04": {
     "src/components/IssueList.tsx#<DropdownMenu>": "4cb0e9d73396",
@@ -162,7 +164,7 @@
     "src/components/ProjectSettingsDialog.tsx#function ProjectSettingRow(": "c6a291d690ce"
   },
   "shared": {
-    "src/index.css": "d137e9642878",
+    "src/index.css": "b181f14d94cc",
     "src/components/ui/buttonVariants.ts": "934b8f61f82f"
   }
 }

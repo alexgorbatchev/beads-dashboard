@@ -234,7 +234,12 @@ export default {
       prepare: loaded,
     },
     L03: {
-      source: [`${list}#<Stack variant="statusTabs">`, `${list}#const STATUS_FILTERS`],
+      source: [
+        `${list}#<Stack variant="statusTabs">`,
+        `${list}#const STATUS_FILTERS`,
+        `${primitives}#function AppPrimitivesStatusCount(`,
+        `${primitives}#function statusCountToneClass(`,
+      ],
       viewport: { width: 1000, height: 640 },
       target: `${header} > div:nth-child(2)`,
       spotlight: true,

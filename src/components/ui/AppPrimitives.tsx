@@ -471,7 +471,7 @@ function AppPrimitivesStatusCount({ status, count }: IAppPrimitivesStatusCountPr
   return (
     <span
       data-testid="AppPrimitivesStatusCount"
-      className={cn("ml-1.5 font-mono opacity-60", statusCountToneClass(status, count))}
+      className={cn("ml-1.5 font-mono", statusCountToneClass(status, count))}
     >
       {count}
     </span>
@@ -480,18 +480,18 @@ function AppPrimitivesStatusCount({ status, count }: IAppPrimitivesStatusCountPr
 
 function statusCountToneClass(status: StatusTone, count: number): string {
   if (count <= 0) {
-    return "";
+    return "text-muted";
   }
 
   if (status === "ready") {
-    return "text-[var(--color-status-closed)]";
+    return "text-green-700 dark:text-green-400";
   }
 
   if (status === "overdue" || status === "blocked") {
-    return "text-destructive";
+    return "text-red-700 dark:text-red-400";
   }
 
-  return "";
+  return "text-muted";
 }
 
 interface IAppPrimitivesSearchInputProps {
