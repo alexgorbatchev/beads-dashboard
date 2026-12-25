@@ -23,6 +23,7 @@ const Default: Story = {
       await mount();
 
       const canvas = within(canvasElement);
+      const documentBody = within(canvasElement.ownerDocument.body);
       const trigger = canvas.getByRole("button", { name: "Toggle theme" });
 
       await userEvent.click(trigger);
@@ -31,9 +32,11 @@ const Default: Story = {
 
       await expect(document.documentElement).toHaveClass("light");
       await expect(window.localStorage.getItem("theme")).toBe("light");
+      await waitFor(() => {
+        expect(documentBody.queryByRole("menu", { hidden: true })).not.toBeInTheDocument();
+      });
 
       await userEvent.click(trigger);
-      const documentBody = within(canvasElement.ownerDocument.body);
       await userEvent.click(await documentBody.findByRole("menuitem", { name: "System" }));
 
       await waitFor(() => {

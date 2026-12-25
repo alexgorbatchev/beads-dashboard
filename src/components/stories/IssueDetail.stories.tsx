@@ -70,7 +70,7 @@ const Default: Story = {
     await expect(documentBody.getByRole("button", { name: /Open/i })).toBeVisible();
 
     await userEvent.click(documentBody.getByRole("heading", { name: /Investigate websocket reconnect failure/i }));
-    const titleInput = documentBody.getByDisplayValue("Investigate websocket reconnect failure");
+    const titleInput = await documentBody.findByDisplayValue("Investigate websocket reconnect failure");
     await userEvent.clear(titleInput);
     await userEvent.type(titleInput, "Investigate websocket reconnects{enter}");
     await expect(args.onUpdateField).toHaveBeenCalledWith("title", "Investigate websocket reconnects");

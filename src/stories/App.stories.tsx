@@ -37,10 +37,10 @@ const Default: Story = {
       });
 
       await userEvent.click(issueList.getByRole("button", { name: /Ship billing API pagination/i }));
-      await expect(documentBody.getByRole("dialog", { name: /Ship billing API pagination/i })).toBeVisible();
+      await expect(await documentBody.findByRole("dialog", { name: /Ship billing API pagination/i })).toBeVisible();
 
       await userEvent.click(documentBody.getByRole("heading", { name: /Ship billing API pagination/i }));
-      const titleInput = documentBody.getByDisplayValue("Ship billing API pagination");
+      const titleInput = await documentBody.findByDisplayValue("Ship billing API pagination");
       await userEvent.clear(titleInput);
       await userEvent.type(titleInput, "Ship billing API pagination v2{enter}");
 
