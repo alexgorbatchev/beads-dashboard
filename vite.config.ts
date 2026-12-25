@@ -3,12 +3,6 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 
-import { fileURLToPath } from "node:url";
-
-const dirname = typeof __dirname !== "undefined"
-  ? __dirname
-  : path.dirname(fileURLToPath(import.meta.url));
-
 function getAllowedHosts(rawAllowedHosts: string | undefined): string[] {
   if (!rawAllowedHosts) {
     return [];
@@ -44,7 +38,7 @@ export default defineConfig(({ mode }) => {
     },
     resolve: {
       alias: {
-        "@": path.resolve(dirname, "./src"),
+        "@": path.resolve(import.meta.dirname, "./src"),
       },
     },
   };
