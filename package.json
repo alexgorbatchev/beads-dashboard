@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "description": "Local web dashboard for browsing Beads projects.",
   "license": "MIT",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "type": "module",
   "bin": {
     "beads-dashboard": "./bin/beads-dashboard.ts"
@@ -58,7 +58,7 @@
     "@playwright/test": "1.66.1",
     "@storybook/react-vite": "^11.1.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
